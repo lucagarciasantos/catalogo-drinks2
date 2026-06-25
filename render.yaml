@@ -1,6 +1,6 @@
 # Render Blueprint — sobe os 3 backends + Redis do Projeto 2 de uma vez.
 # Como usar: no painel do Render -> New + -> Blueprint -> conecte o repo
-# catalogo-drinks. O Render le este arquivo e cria tudo. Se algum campo
+# catalogo-drinks2. O Render le este arquivo e cria tudo. Se algum campo
 # reclamar, da pra criar os servicos manualmente (ver DEPLOY.md) com os mesmos valores.
 
 # Segredo do JWT compartilhado entre auth-service e resource-service.

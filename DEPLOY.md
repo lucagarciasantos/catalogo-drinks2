@@ -35,7 +35,7 @@ git push origin main
 ### Opção A — Blueprint (automático)
 
 1. Acesse https://render.com e faça login com o GitHub.
-2. **New +** → **Blueprint** → conecte o repositório `catalogo-drinks`.
+2. **New +** → **Blueprint** → conecte o repositório `catalogo-drinks2`.
 3. O Render lê o `render.yaml` e cria: `projeto2-redis`, `auth-service`,
    `resource-service`, `notification-service`. Confirme e aguarde o build.
 
@@ -73,7 +73,7 @@ https://notification-service-xxxx.onrender.com
 ## Passo 3 — Frontend na Vercel
 
 1. Acesse https://vercel.com e faça login com o GitHub.
-2. **Add New… → Project** → importe o repo `catalogo-drinks`.
+2. **Add New… → Project** → importe o repo `catalogo-drinks2`.
 3. Em **Root Directory**, selecione **`frontend`** (importante: é um monorepo).
    O preset **Vite** é detectado sozinho (build `npm run build`, output `dist`).
 4. Em **Environment Variables**, adicione (use as URLs do Passo 2 — note o `wss://`):

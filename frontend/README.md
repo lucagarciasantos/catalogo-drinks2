@@ -44,10 +44,10 @@ Este projeto foi desenvolvido com as seguintes tecnologias:
 
 ```bash
 # Clone o repositório
-git clone https://github.com/lucagarciasantos/catalogo-drinks.git
+git clone https://github.com/lucagarciasantos/catalogo-drinks2.git
 
 # Entre na pasta do projeto
-cd catalogo-drinks
+cd catalogo-drinks2
 
 # Instale as dependências
 npm install
@@ -76,7 +76,7 @@ Após rodar `npm run dev`, acesse [http://localhost:5173](http://localhost:5173)
 ## 📁 Estrutura do projeto
 
 ```
-catalogo-drinks/
+catalogo-drinks2/
 ├── public/             # Arquivos estáticos públicos
 ├── src/                # Código-fonte da aplicação
 │   ├── components/     # Componentes reutilizáveis
